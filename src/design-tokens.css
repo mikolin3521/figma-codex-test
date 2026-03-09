@@ -1,0 +1,34 @@
+:root {
+  --ds-primary-50: #fff4ed;
+  --ds-primary-100: #ffe6d5;
+  --ds-primary-400: #fb743c;
+  --ds-primary-500: #f94f16;
+  --ds-primary-600: #e0320b;
+  --ds-primary-700: #c2240c;
+  --ds-primary-900: #7c1c12;
+
+  --ds-info-50: #ecfaff;
+  --ds-info-100: #d4f2ff;
+  --ds-info-600: #0087ff;
+  --ds-info-700: #006fff;
+
+  --ds-neutral-0: #ffffff;
+  --ds-neutral-50: #f6f7f9;
+  --ds-neutral-100: #eceff2;
+  --ds-neutral-200: #d4dae3;
+  --ds-neutral-300: #afbaca;
+  --ds-neutral-400: #8396ad;
+  --ds-neutral-500: #637994;
+  --ds-neutral-700: #414f63;
+  --ds-neutral-800: #384354;
+  --ds-neutral-900: #2a313c;
+  --ds-neutral-950: #212630;
+
+  --ds-surface-default: #f7efea;
+  --ds-surface-page: #efe6e1;
+  --ds-text-primary: var(--ds-neutral-900);
+  --ds-text-secondary: var(--ds-neutral-700);
+  --ds-text-subtitle: var(--ds-neutral-400);
+  --ds-text-invert: #ffffff;
+  --ds-border-soft: var(--ds-neutral-200);
+}
